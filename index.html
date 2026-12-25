@@ -58,7 +58,7 @@ function personalManifest(code){
  const l=document.createElement('link');l.rel='manifest';l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m));document.head.append(l)
 }
 
-const SIZE=54,STAY='malirang-v1:stay-in-browser'
+const SIZE=48,STAY='malirang-v1:stay-in-browser'
 </script>
 <script>const $=id=>document.getElementById(id),here=location.href.split('#')[0],root=new URL('./',here).href
 const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1,standalone=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches

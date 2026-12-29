@@ -52,7 +52,7 @@ const Lock=(()=>{
 
 // 아이폰 홈 화면 앱은 Safari와 저장 공간이 달라서, 이 기기의 설치 정보 안에만 코드를 넣어 다시 묻지 않게 한다. 서버로 보내지 않는다.
 function personalManifest(code){
- const m={"id":"./","name":"말리랑 · 30일 언어 챌린지","short_name":"말리랑","description":"글자를 읽고 쓰며 떠나는 30일 언어 여행","lang":"ko","dir":"ltr","scope":"./","start_url":"./index.html","display":"standalone","background_color":"#fcfbf6","theme_color":"#d4f1e5","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},at=s=>new URL(s,location.href.split('#')[0]).href
+ const m={"id":"./","name":"말리랑 · 120일 태국어 챌린지","short_name":"말리랑","description":"글자를 읽고 쓰며 떠나는 120일 태국어 여행","lang":"ko","dir":"ltr","scope":"./","start_url":"./index.html","display":"standalone","background_color":"#fcfbf6","theme_color":"#d4f1e5","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},at=s=>new URL(s,location.href.split('#')[0]).href
  Object.assign(m,{id:at('./'),scope:at('./'),start_url:at('./index.html')+'#'+code,icons:m.icons.map(i=>({...i,src:at(i.src)}))})
  document.querySelectorAll('link[rel=manifest]').forEach(x=>x.remove())
  const l=document.createElement('link');l.rel='manifest';l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m));document.head.append(l)
